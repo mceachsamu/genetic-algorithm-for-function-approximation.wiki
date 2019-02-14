@@ -1,3 +1,5 @@
 Welcome to the genetic-algorithm-for-function-approximation wiki!
 The main purpose of this project is to build a genetic algorithm for function approximation in Unity.
 The reason Im doing this in unity is because I think that their are interesting applications for function approximation that could be made in 3d rendering. The application I am most interested in is seeing if 3 dimensional shapes can be approximated using a series of 3 dimensional functions, giving the potential to reduce storage space when storing large 3d meshes. I could have built the same thing in c++ with opengl, but it is alot harder to debug with c++ than c#. Essentially I'm using unity as a simple rendering engine that I know will work for any basic visual testing that might need to be done.
+
+I think the wiki is supposed to be used to help people trouble shoot, but im just gonna treat it as a developer blog because I dont know how to make a normal blog.
